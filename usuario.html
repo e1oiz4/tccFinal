@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Conta - Hospedagem Rápida</title>
+  <link rel="stylesheet" href="usuario.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">Hospedagem Rápida</div>
+    <nav>
+      <a href="telausuario.html">Início</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <section class="perfil-box">
+      <img src="imagens/avatar.webp" class="foto-perfil">
+      <h2 id="nomeUsuario">Usuário</h2>
+      <p id="emailUsuario"></p>
+      <button class="btn-editar" onclick="editarPerfil()">Editar Perfil</button>
+    </section>
+
+    <section class="info-box">
+      <h3>Informações Pessoais</h3>
+      <p><strong>Telefone:</strong> <span id="telefoneUsuario"></span></p>
+      <p><strong>Endereço:</strong> <span id="enderecoUsuario"></span></p>
+      <p><strong>Cidade:</strong> <span id="cidadeUsuario"></span></p>
+    </section>
+
+    <section class="reservas-box">
+      <h3>Minhas Reservas</h3>
+      <div id="listaReservas" class="reserva-lista">
+        <!-- Reservas carregadas pelo JS -->
+      </div>
+    </section>
+
+  </main>
+
+  <script src="usuario.js"></script>
+
+</body>
+</html>

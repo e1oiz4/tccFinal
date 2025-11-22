@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospedagem Rápida</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="imagens/logo.png" alt="Logo Hospedagem Rápida" class="logo">
+      <h1>Hospedagem Rápida</h1>
+    </div>
+    <nav>
+      <button id="menu-btn">&#9776;</button>
+      <ul id="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+    <button class="conta-btn" onclick="window.location.href='conta.html'">Não possui uma conta?</button>
+  
+  </header>
+  <main>
+    <!-- Seção de boas-vindas -->
+    <section class="intro">
+      <h2>Seja bem-vindo!!</h2>
+      <p>Encontre hotéis que deseja se hospedar de forma rápida, segura e confiável!</p>
+      
+      <div class="search-bar">
+        <input type="text" placeholder="Pesquisar hotéis...">
+        <button>&#128269;</button>
+      </div>
+    </section>
+
+    <!-- Seção de opções -->
+    <section class="cards">
+      <div class="card">
+        <h3>Hotéis da sua cidade!</h3>
+        <br>
+        <br>
+        <br>
+        <button onclick="window.location.href='cidade.html'">Ver</button>
+      </div>
+      <div class="card">
+        <h3>Hotéis de cidades vizinhas!</h3>
+        <br>
+        <br>
+
+        <button onclick="window.location.href='vizinhas.html'">Ver</button>
+      </div>
+      <div class="card">
+        <h3>Hotéis de Melhores avaliações!</h3>
+        <p class="stars">★★★★&#9733;</p>
+        <button onclick="window.location.href='melhores.html'">Ver</button>
+      </div>
+    </section>
+
+
+
+    <!-- Galeria de hotéis -->
+    <section class="galeria">
+      <h2>Conheça alguns dos nossos hotéis parceiros</h2>
+      <div class="galeria-grid">
+        <img src="imagens/hotel1.webp" alt="Hotel 1">
+        <img src="imagens/hotel2.webp" alt="Hotel 2">
+        <img src="imagens/hotel3.png" alt="Hotel 3">
+        <img src="imagens/hotel4.webp" alt="Hotel 4">
+      </div>
+    </section>
+  </main>
+
+    <!-- Seção Sobre -->
+    <section class="sobre-home">
+      <h2>Sobre nós</h2>
+      <p>
+        A <strong>Hospedagem Rápida</strong> nasceu com o propósito de tornar a busca por hospedagens mais fácil e acessível.  
+        Nossa plataforma conecta você aos melhores hotéis, pousadas e resorts do Brasil, 
+        com avaliações reais e preços transparentes.  
+      </p>
+      <p>
+        Buscamos oferecer conforto, praticidade e confiança — tudo o que você precisa para uma experiência de viagem inesquecível.
+      </p>
+      <button onclick="window.location.href='sobre.html'">Saiba mais</button>
+    </section>
+
+  <footer>
+    <p>&copy; 2025 Hospedagem Rápida | Todos os direitos reservados.</p>
+    <p>Email: contato@hospedagemrapida.com | Telefone: (11) 99999-9999</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+
+
+</body>
+
+
+</html>

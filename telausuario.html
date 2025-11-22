@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospedagem Rápida</title>
+  <link rel="stylesheet" href="style.css">
+
+<style>
+/* Header simples e alinhado */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 18px;
+  gap: 20px;
+  background: #03234b;
+  color: white;
+}
+
+/* logo e título */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo { 
+  width: 120px;
+  height: auto;
+  padding-left: 25px;}
+
+/* menu, botão e ícone juntos */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* lista horizontal */
+#menu {
+  display: flex;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+#menu li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+/* botão do menu */
+#menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: white;
+  cursor: pointer;
+}
+
+/* ícone do usuário */
+.user-icon {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+/* responsividade simples */
+@media (max-width: 700px) {
+  #menu { display: none; }
+  #menu-btn { display: inline-block; }
+}
+</style>
+
+
+</head>
+<body>
+
+<header>
+  <div class="header-left">
+    <img src="imagens/logo.png" alt="Logo" class="logo">
+    <h1>Hospedagem Rápida</h1>
+  </div>
+
+  <div class="header-right">
+    <button id="menu-btn" aria-label="Abrir menu">&#9776;</button>
+
+    <ul id="menu">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+
+    <a href="usuario.html" class="user-icon" title="Usuário">
+      <svg width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+        <circle cx="12" cy="7" r="4"></circle>
+        <path d="M5.5 21c1.5-4 5-6 6.5-6s5 2 6.5 6"></path>
+      </svg>
+    </a>
+  </div>
+</header>
+
+
+  <main>
+    <!-- Seção de boas-vindas -->
+    <section class="intro">
+      <h2>Seja bem-vindo!!</h2>
+      <p>Encontre hotéis que deseja se hospedar de forma rápida, segura e confiável!</p>
+      
+      <div class="search-bar">
+        <input type="text" placeholder="Pesquisar hotéis...">
+        <button>&#128269;</button>
+      </div>
+    </section>
+
+    <!-- Seção de opções -->
+    <section class="cards">
+      <div class="card">
+        <h3>Hotéis da sua cidade!</h3>
+        <br>
+        <br>
+        <br>
+        <button onclick="window.location.href='cidade.html'">Ver</button>
+      </div>
+      <div class="card">
+        <h3>Hotéis de cidades vizinhas!</h3>
+        <br>
+        <br>
+
+        <button onclick="window.location.href='vizinhas.html'">Ver</button>
+      </div>
+      <div class="card">
+        <h3>Hotéis de Melhores avaliações!</h3>
+        <p class="stars">★★★★&#9733;</p>
+        <button onclick="window.location.href='melhores.html'">Ver</button>
+      </div>
+    </section>
+
+
+
+    <!-- Galeria de hotéis -->
+    <section class="galeria">
+      <h2>Conheça alguns dos nossos hotéis parceiros</h2>
+      <div class="galeria-grid">
+        <img src="imagens/hotel1.webp" alt="Hotel 1">
+        <img src="imagens/hotel2.webp" alt="Hotel 2">
+        <img src="imagens/hotel3.png" alt="Hotel 3">
+        <img src="imagens/hotel4.webp" alt="Hotel 4">
+      </div>
+    </section>
+  </main>
+
+    <!-- Seção Sobre -->
+    <section class="sobre-home">
+      <h2>Sobre nós</h2>
+      <p>
+        A <strong>Hospedagem Rápida</strong> nasceu com o propósito de tornar a busca por hospedagens mais fácil e acessível.  
+        Nossa plataforma conecta você aos melhores hotéis, pousadas e resorts do Brasil, 
+        com avaliações reais e preços transparentes.  
+      </p>
+      <p>
+        Buscamos oferecer conforto, praticidade e confiança — tudo o que você precisa para uma experiência de viagem inesquecível.
+      </p>
+      <button onclick="window.location.href='sobre.html'">Saiba mais</button>
+    </section>
+
+  <footer>
+    <p>&copy; 2025 Hospedagem Rápida | Todos os direitos reservados.</p>
+    <p>Email: contato@hospedagemrapida.com | Telefone: (11) 99999-9999</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+
+
+</body>
+
+
+</html>
